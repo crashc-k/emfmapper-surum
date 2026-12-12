@@ -23,7 +23,7 @@
   ]
  },
  "android": {
-  "indirme_url": "https://github.com/crashc-k/emfmapper-surum/releases/latest"
+  "indirme_url": "https://github.com/crashc-k/emfmapper-surum/raw/main/apk/emfmapper.apk"
  },
  "masaustu": {
   "indirme_url": "https://github.com/crashc-k/emfapp"
