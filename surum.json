@@ -1,25 +1,22 @@
 {
- "surum": "1.7.0",
- "tarih": "2026-12-11",
+ "surum": "1.7.2",
+ "tarih": "2026-12-12",
  "denetim_url": "https://raw.githubusercontent.com/crashc-k/emfmapper-surum/main/surum.json",
  "notlar": {
   "tr": [
-   "Masaüstü güncelleme: program git çalışma kopyasından çalışıyorsa güncellemeler doğrudan depodan (git fetch) denetlenir; sürüm numarası değişmese de yeni işlemeler (küçük düzeltmeler) “N yeni işleme” olarak bildirilir ve “Şimdi güncelle” ile alınır (yalnız git pull --ff-only; yerel değişiklik varsa dokunulmaz).",
-   "Güncelleme hataları ayrıldı: ağ yok / ad çözülemedi / zaman aşımı / sürüm bilgisi henüz yayımlanmamış (HTTP 404) / sunucu hatası / geçersiz yanıt / git kimlik doğrulaması; Uzman görünümde denenen adres ya da git dalı gösterilir. Elle denetimin sonucu şeritte görünür.",
-   "Masaüstüne telefon özellikleri: “📱 EMFMapper kayıtları” sekmesi (telefonun JSON/CSV/GeoJSON dışa aktarımı ve paylaşım sunucusu; ölçüm ve şebeke kayıtları, sınıra oran, soluk birim karşılıkları, Ölçüm tablosuna ekleme, telefondaki Cihazlarım'ı kalibrasyonuyla aktarma); Basit'te “📱 Telefon kayıtları”.",
-   "Araçlar > Gizli kod rehberi (telefonda sinyal bilgisi nerede) ve Ayarlar > Sorun bildir / Tanılama (Uzman)."
+   "Haritada her kayıt bir nokta: dokununca açılan pencerede değer ve soluk birim karşılıkları, limit oranı/durumu, zaman, ölçer, konum doğruluğu ve tür; şebeke kayıtlarında hücre özeti (Basit sade, Uzman ayrıntılı). Aynı noktadaki kayıtlarda en yenisi gösterilir, ‹ › ile diğerleri gezilir; geri tuşu pencereyi kapatır.",
+   "Uzakta yakın noktalar sayılı tek kümede birleşir (renk = kümedeki en kötü durum); kümeye dokununca yakınlaşır, en yakında çevresine açılır.",
+   "Haritada varsayılan olarak son 10 kayıt; eskiler kayıtlı kalır. Haritadaki “Kayıtlar” düğmesiyle Son 10 / Tümü / Tarih aralığı / Seçilenler; listeden “Haritada” ve seçilenleri haritada göster. Seçim hatırlanır."
   ],
   "en": [
-   "Desktop updates: when the program runs from a git working copy, updates are checked directly in the repository (git fetch); new commits (small fixes) are reported as “N new commits” even if the version number is unchanged, and fetched with “Update now” (git pull --ff-only only; nothing is touched if there are local changes).",
-   "Update errors are now told apart: no network / name not resolved / timeout / version info not published yet (HTTP 404) / server error / invalid reply / git authentication; the Expert view shows the address or git branch tried. The result of a manual check appears in the banner.",
-   "Phone features on the desktop: “📱 EMFMapper records” tab (phone JSON/CSV/GeoJSON export and the sharing server; measurement and network records, ratio to limit, faded unit equivalents, add to the measurement table, import the phone's My meters with calibration); “📱 Phone records” in Simple view.",
-   "Tools > Hidden code guide (where the signal info is on the phone) and Settings > Report a problem / Diagnostics (Expert)."
+   "Every record is a point on the map: tapping it opens a box with the value and faded unit equivalents, limit ratio/status, time, meter, location accuracy and type; network records show the cell summary (Simple: brief, Expert: full). Several records at one point show the latest, with ‹ › for the others; the back button closes the box.",
+   "When zoomed out, nearby points merge into a numbered cluster (colour = worst status in it); tap to zoom in, at the closest zoom it spreads out.",
+   "By default only the last 10 records are on the map; older ones stay saved. The map's “Records” button offers Last 10 / All / Date range / Selected; “On map” and show selected from the list. The choice is remembered."
   ],
   "zh-Hans": [
-   "桌面版更新：程序从 git 工作副本运行时，直接在仓库中检查更新（git fetch）；即使版本号未变，新提交（小修复）也会显示为“N 个新提交”，可通过“立即更新”获取（仅 git pull --ff-only；有本地更改时不做任何改动）。",
-   "更新错误现已区分：无网络 / 无法解析名称 / 超时 / 版本信息尚未发布（HTTP 404）/ 服务器错误 / 无效响应 / git 身份验证；专家视图显示所尝试的地址或 git 分支。手动检查的结果显示在横幅中。",
-   "桌面版新增手机功能：“📱 EMFMapper 记录”标签页（手机 JSON/CSV/GeoJSON 导出和共享服务器；测量和网络记录、与限值之比、浅色单位换算、添加到测量表、导入手机上的“我的仪器”及校准信息）；简易视图中为“📱 手机记录”。",
-   "工具 > 隐藏代码指南（手机上的信号信息在哪里）以及设置 > 报告问题 / 诊断（专家）。"
+   "每条记录在地图上显示为一个点：点击后弹出窗口，显示数值及淡色单位换算、限值比例/状态、时间、仪器、位置精度和类型；网络记录显示小区摘要（简易视图简洁，专家视图详细）。同一位置有多条记录时显示最新一条，可用 ‹ › 查看其他记录；返回键可关闭窗口。",
+   "缩小地图时，相邻的点会合并为带数字的聚合点（颜色 = 其中最差的状态）；点击可放大，最大缩放时会向四周展开。",
+   "地图默认只显示最近 10 条记录；较早的记录仍保存。地图上的“记录”按钮提供 最近 10 条 / 全部 / 日期范围 / 所选；也可在列表中“在地图上显示”单条或所选记录。所选方式会被记住。"
   ]
  },
  "android": {
