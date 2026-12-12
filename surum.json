@@ -1,0 +1,53 @@
+{
+ "surum": "1.7.0",
+ "tarih": "2026-12-11",
+ "denetim_url": "https://raw.githubusercontent.com/crashc-k/emfmapper-surum/main/surum.json",
+ "notlar": {
+  "tr": [
+   "Masaüstü güncelleme: program git çalışma kopyasından çalışıyorsa güncellemeler doğrudan depodan (git fetch) denetlenir; sürüm numarası değişmese de yeni işlemeler (küçük düzeltmeler) “N yeni işleme” olarak bildirilir ve “Şimdi güncelle” ile alınır (yalnız git pull --ff-only; yerel değişiklik varsa dokunulmaz).",
+   "Güncelleme hataları ayrıldı: ağ yok / ad çözülemedi / zaman aşımı / sürüm bilgisi henüz yayımlanmamış (HTTP 404) / sunucu hatası / geçersiz yanıt / git kimlik doğrulaması; Uzman görünümde denenen adres ya da git dalı gösterilir. Elle denetimin sonucu şeritte görünür.",
+   "Masaüstüne telefon özellikleri: “📱 EMFMapper kayıtları” sekmesi (telefonun JSON/CSV/GeoJSON dışa aktarımı ve paylaşım sunucusu; ölçüm ve şebeke kayıtları, sınıra oran, soluk birim karşılıkları, Ölçüm tablosuna ekleme, telefondaki Cihazlarım'ı kalibrasyonuyla aktarma); Basit'te “📱 Telefon kayıtları”.",
+   "Araçlar > Gizli kod rehberi (telefonda sinyal bilgisi nerede) ve Ayarlar > Sorun bildir / Tanılama (Uzman)."
+  ],
+  "en": [
+   "Desktop updates: when the program runs from a git working copy, updates are checked directly in the repository (git fetch); new commits (small fixes) are reported as “N new commits” even if the version number is unchanged, and fetched with “Update now” (git pull --ff-only only; nothing is touched if there are local changes).",
+   "Update errors are now told apart: no network / name not resolved / timeout / version info not published yet (HTTP 404) / server error / invalid reply / git authentication; the Expert view shows the address or git branch tried. The result of a manual check appears in the banner.",
+   "Phone features on the desktop: “📱 EMFMapper records” tab (phone JSON/CSV/GeoJSON export and the sharing server; measurement and network records, ratio to limit, faded unit equivalents, add to the measurement table, import the phone's My meters with calibration); “📱 Phone records” in Simple view.",
+   "Tools > Hidden code guide (where the signal info is on the phone) and Settings > Report a problem / Diagnostics (Expert)."
+  ],
+  "zh-Hans": [
+   "桌面版更新：程序从 git 工作副本运行时，直接在仓库中检查更新（git fetch）；即使版本号未变，新提交（小修复）也会显示为“N 个新提交”，可通过“立即更新”获取（仅 git pull --ff-only；有本地更改时不做任何改动）。",
+   "更新错误现已区分：无网络 / 无法解析名称 / 超时 / 版本信息尚未发布（HTTP 404）/ 服务器错误 / 无效响应 / git 身份验证；专家视图显示所尝试的地址或 git 分支。手动检查的结果显示在横幅中。",
+   "桌面版新增手机功能：“📱 EMFMapper 记录”标签页（手机 JSON/CSV/GeoJSON 导出和共享服务器；测量和网络记录、与限值之比、浅色单位换算、添加到测量表、导入手机上的“我的仪器”及校准信息）；简易视图中为“📱 手机记录”。",
+   "工具 > 隐藏代码指南（手机上的信号信息在哪里）以及设置 > 报告问题 / 诊断（专家）。"
+  ]
+ },
+ "android": {
+  "indirme_url": "https://github.com/crashc-k/emfmapper-surum/releases/latest"
+ },
+ "masaustu": {
+  "indirme_url": "https://github.com/crashc-k/emfapp"
+ },
+ "veri": {
+  "limitler": {
+   "surum": null,
+   "tarih": null,
+   "ozet": "f8bcd2cc"
+  },
+  "cihazlar": {
+   "surum": 1,
+   "tarih": "2026-12-07",
+   "ozet": "a95edadd"
+  },
+  "telefon_kodlari": {
+   "surum": 2,
+   "tarih": "2026-12-08",
+   "ozet": "c40775b8"
+  },
+  "birimler": {
+   "surum": 1,
+   "tarih": "2026-12-08",
+   "ozet": "e7321eec"
+  }
+ }
+}
