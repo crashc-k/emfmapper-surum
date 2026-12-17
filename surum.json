@@ -1,26 +1,29 @@
 {
- "surum": "1.7.2",
- "tarih": "2026-12-12",
+ "surum": "1.7.3",
+ "tarih": "2026-12-17",
  "denetim_url": "https://raw.githubusercontent.com/crashc-k/emfmapper-surum/main/surum.json",
  "notlar": {
   "tr": [
-   "Haritada her kayıt bir nokta: dokununca açılan pencerede değer ve soluk birim karşılıkları, limit oranı/durumu, zaman, ölçer, konum doğruluğu ve tür; şebeke kayıtlarında hücre özeti (Basit sade, Uzman ayrıntılı). Aynı noktadaki kayıtlarda en yenisi gösterilir, ‹ › ile diğerleri gezilir; geri tuşu pencereyi kapatır.",
-   "Uzakta yakın noktalar sayılı tek kümede birleşir (renk = kümedeki en kötü durum); kümeye dokununca yakınlaşır, en yakında çevresine açılır.",
-   "Haritada varsayılan olarak son 10 kayıt; eskiler kayıtlı kalır. Haritadaki “Kayıtlar” düğmesiyle Son 10 / Tümü / Tarih aralığı / Seçilenler; listeden “Haritada” ve seçilenleri haritada göster. Seçim hatırlanır."
+   "Android: yeni sürüm uygulamanın içinden indirilip kurulur (“İndir ve kur”): ilerleme ve İptal, “Yalnızca Wi‑Fi'de indir”, kesilen indirme kaldığı yerden sürer.",
+   "Kurmadan önce APK doğrulanır: yayımlanan SHA-256 özeti ve boyutu, imza sertifikası ve sürüm numarası; uyuşmazsa kurulmaz. Kurulumu her zaman Android'in kendi onay penceresi yapar; ilk seferde “Bilinmeyen uygulamaları yükle” izni istenir.",
+   "“Otomatik” kipte güncelleme kendiliğinden indirilir ve kurmak için sorulur. “Tarayıcıda aç” yedek olarak duruyor."
   ],
   "en": [
-   "Every record is a point on the map: tapping it opens a box with the value and faded unit equivalents, limit ratio/status, time, meter, location accuracy and type; network records show the cell summary (Simple: brief, Expert: full). Several records at one point show the latest, with ‹ › for the others; the back button closes the box.",
-   "When zoomed out, nearby points merge into a numbered cluster (colour = worst status in it); tap to zoom in, at the closest zoom it spreads out.",
-   "By default only the last 10 records are on the map; older ones stay saved. The map's “Records” button offers Last 10 / All / Date range / Selected; “On map” and show selected from the list. The choice is remembered."
+   "Android: new versions are downloaded and installed from inside the app (“Download and install”): progress and Cancel, “Download on Wi‑Fi only”, an interrupted download resumes where it stopped.",
+   "Before installing, the APK is verified: published SHA-256 checksum and size, signing certificate and version number; on a mismatch it is not installed. Installation is always done by Android's own confirmation window; the first time it asks for the “Install unknown apps” permission.",
+   "In “Automatic” mode the update is downloaded by itself and you are asked before installing. “Open in browser” remains as a fallback."
   ],
   "zh-Hans": [
-   "每条记录在地图上显示为一个点：点击后弹出窗口，显示数值及淡色单位换算、限值比例/状态、时间、仪器、位置精度和类型；网络记录显示小区摘要（简易视图简洁，专家视图详细）。同一位置有多条记录时显示最新一条，可用 ‹ › 查看其他记录；返回键可关闭窗口。",
-   "缩小地图时，相邻的点会合并为带数字的聚合点（颜色 = 其中最差的状态）；点击可放大，最大缩放时会向四周展开。",
-   "地图默认只显示最近 10 条记录；较早的记录仍保存。地图上的“记录”按钮提供 最近 10 条 / 全部 / 日期范围 / 所选；也可在列表中“在地图上显示”单条或所选记录。所选方式会被记住。"
+   "Android：可在应用内下载并安装新版本（“下载并安装”）：显示进度并可取消，遵循“仅在 Wi‑Fi 下下载”，中断的下载可从断点继续。",
+   "安装前会验证 APK：已发布的 SHA-256 校验值和大小、签名证书及版本号；不一致则不安装。安装始终由 Android 自带的确认窗口完成；首次会请求“安装未知应用”权限。",
+   "“自动”模式下会自动下载更新，安装前仍会询问。“在浏览器中打开”保留为备用方式。"
   ]
  },
  "android": {
-  "indirme_url": "https://github.com/crashc-k/emfmapper-surum/raw/main/apk/emfmapper.apk"
+  "indirme_url": "https://github.com/crashc-k/emfmapper-surum/raw/main/apk/emfmapper.apk",
+  "sha256": "3890310881a163cb02e2d9c31d63844d2b4668a4ebf8d0316bc311b78d4b51cd",
+  "boyut": 1631334,
+  "surum_kodu": 10703
  },
  "masaustu": {
   "indirme_url": "https://github.com/crashc-k/emfapp"
