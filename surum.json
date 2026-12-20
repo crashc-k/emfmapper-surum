@@ -1,29 +1,29 @@
 {
- "surum": "1.7.3",
- "tarih": "2026-12-17",
+ "surum": "1.8.0",
+ "tarih": "2026-12-20",
  "denetim_url": "https://raw.githubusercontent.com/crashc-k/emfmapper-surum/main/surum.json",
  "notlar": {
   "tr": [
-   "Android: yeni sürüm uygulamanın içinden indirilip kurulur (“İndir ve kur”): ilerleme ve İptal, “Yalnızca Wi‑Fi'de indir”, kesilen indirme kaldığı yerden sürer.",
-   "Kurmadan önce APK doğrulanır: yayımlanan SHA-256 özeti ve boyutu, imza sertifikası ve sürüm numarası; uyuşmazsa kurulmaz. Kurulumu her zaman Android'in kendi onay penceresi yapar; ilk seferde “Bilinmeyen uygulamaları yükle” izni istenir.",
-   "“Otomatik” kipte güncelleme kendiliğinden indirilir ve kurmak için sorulur. “Tarayıcıda aç” yedek olarak duruyor."
+   "Android: Canlı kayıt sırasında kalıcı, sessiz bir bildirim: bağlı ağ (operatör · teknoloji), hücre kimliği, bant, sinyal gücü ve nokta sayısı; “Durdur” düğmesi; ekran kapalıyken kayıt sürer. Konum bildirimde görünmez. Ayarlar (Uzman): hücre değişince ses/titreşim (varsayılan kapalı).",
+   "Gizlilik (KVKK): aydınlatma ve açık rıza ayrı; rıza metni sürümü kaydedilir; konum yuvarlama en az 50 m; “Sunucudaki kayıtlarım” ve tümünü silme; hücre bilgisi paylaşımı varsayılan kapalı; metin bağlantıları Ayarlar ve Hakkında'da.",
+   "Haritada son 10 kayıt, kümeleme ve kayıt açılır pencereleri; Ayarlarda arama ve ⓘ bilgi düğmeleri; uygulama içinden güncelleme indirme ve kurma."
   ],
   "en": [
-   "Android: new versions are downloaded and installed from inside the app (“Download and install”): progress and Cancel, “Download on Wi‑Fi only”, an interrupted download resumes where it stopped.",
-   "Before installing, the APK is verified: published SHA-256 checksum and size, signing certificate and version number; on a mismatch it is not installed. Installation is always done by Android's own confirmation window; the first time it asks for the “Install unknown apps” permission.",
-   "In “Automatic” mode the update is downloaded by itself and you are asked before installing. “Open in browser” remains as a fallback."
+   "Android: a persistent, silent notification during Live recording: connected network (operator · technology), cell ID, band, signal strength and point count; a “Stop” button; recording continues with the screen off. Location is never shown in the notification. Settings (Expert): sound/vibration on cell change (off by default).",
+   "Privacy (KVKK): separate privacy notice and explicit consent; consent text version is stored; location rounding at least 50 m; “My records on the server” and delete-all; cell-info sharing is off by default; links to the texts in Settings and About.",
+   "Last 10 records on the map, clustering and record popups; search and ⓘ info buttons in Settings; in-app update download and install."
   ],
   "zh-Hans": [
-   "Android：可在应用内下载并安装新版本（“下载并安装”）：显示进度并可取消，遵循“仅在 Wi‑Fi 下下载”，中断的下载可从断点继续。",
-   "安装前会验证 APK：已发布的 SHA-256 校验值和大小、签名证书及版本号；不一致则不安装。安装始终由 Android 自带的确认窗口完成；首次会请求“安装未知应用”权限。",
-   "“自动”模式下会自动下载更新，安装前仍会询问。“在浏览器中打开”保留为备用方式。"
+   "Android：实时记录期间显示常驻静音通知：已连接网络（运营商 · 制式）、小区 ID、频段、信号强度和点数；带“停止”按钮；熄屏后记录继续。通知中不显示位置。设置（专家）：小区变化时响铃/振动（默认关闭）。",
+   "隐私（KVKK）：告知与明确同意分开；保存同意文本版本；位置模糊至少 50 米；“服务器上的我的记录”及全部删除；小区信息共享默认关闭；设置和关于中提供文本链接。",
+   "地图显示最近 10 条记录、聚合和记录弹窗；设置中的搜索和 ⓘ 提示按钮；应用内下载并安装更新。"
   ]
  },
  "android": {
   "indirme_url": "https://github.com/crashc-k/emfmapper-surum/raw/main/apk/emfmapper.apk",
-  "sha256": "3890310881a163cb02e2d9c31d63844d2b4668a4ebf8d0316bc311b78d4b51cd",
-  "boyut": 1631334,
-  "surum_kodu": 10703
+  "sha256": "76dcbf574edc1dcc33d645928051b7b1c915cf8b5c3daf8cb4fb393639d0407c",
+  "boyut": 1666000,
+  "surum_kodu": 10800
  },
  "masaustu": {
   "indirme_url": "https://github.com/crashc-k/emfapp"
